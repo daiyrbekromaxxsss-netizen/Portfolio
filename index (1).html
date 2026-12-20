@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каршалова Аяжан — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;700&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="prog"></div>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home">Аяжан</a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+    <nav id="nav">
+      <a href="#about" data-i="n_about"></a>
+      <a href="#edu" data-i="n_edu"></a>
+      <a href="#skills" data-i="n_skills"></a>
+      <a href="#goals" data-i="n_goals"></a>
+      <a href="#swot" data-i="n_swot"></a>
+      <a href="#gallery" data-i="n_gal"></a>
+      <a href="#contact" data-i="n_contact"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-l="kk">ҚАЗ</button><button data-l="ru">РУС</button><button data-l="en">ENG</button>
+    </div>
+    <button class="theme" id="theme" aria-label="Theme">🌙</button>
+  </div>
+</header>
+
+<main>
+<section id="home"><div class="wrap hero">
+  <div>
+    <h1>Каршалова Аяжан Бақытжанқызы</h1>
+    <p class="role" data-i="role"></p>
+    <p class="rot"><span id="rot"></span></p>
+    <div class="btns">
+      <a class="btn main" href="#contact" data-i="b_contact"></a>
+      <a class="btn line" href="#swot" data-i="b_swot"></a>
+    </div>
+  </div>
+  <div class="arch"><img src="photo1.jpg" alt="Аяжан"></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2 data-i="n_about"></h2>
+  <div class="about">
+    <div>
+      <p data-i="about1"></p><p data-i="about2"></p>
+      <div class="tags" id="tags"></div>
+    </div>
+    <img src="photo2.jpg" alt="Аяжан">
+  </div>
+</div></section>
+
+<section id="edu"><div class="wrap">
+  <h2 data-i="n_edu"></h2>
+  <div class="edu">
+    <h3 data-i="uni"></h3>
+    <dl>
+      <dt data-i="l_group"></dt><dd>216-топ</dd>
+      <dt data-i="l_prog"></dt><dd>B019 — <span data-i="prog"></span></dd>
+      <dt data-i="l_subj"></dt><dd data-i="subj"></dd>
+    </dl>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 data-i="n_skills"></h2>
+  <div class="skills">
+    <div class="card"><h3>English</h3><small data-i="en_lvl"></small>
+      <div class="meter"><i data-w="78"></i></div>
+      <ul><li data-i="en_p1"></li><li data-i="en_p2"></li></ul></div>
+    <div class="card"><h3 data-i="tr_name"></h3><small data-i="tr_lvl"></small>
+      <div class="meter"><i data-w="72"></i></div>
+      <ul><li data-i="tr_p1"></li></ul></div>
+  </div>
+</div></section>
+
+<section id="goals"><div class="wrap">
+  <h2 data-i="n_goals"></h2>
+  <div class="goals">
+    <div class="goal"><h3 data-i="g1t"></h3><p data-i="g1"></p></div>
+    <div class="goal"><h3 data-i="g2t"></h3><p data-i="g2"></p></div>
+  </div>
+</div></section>
+
+<section id="swot"><div class="wrap">
+  <h2 data-i="swot_t"></h2>
+  <p class="sub" data-i="swot_goal"></p>
+  <div class="tabs" id="tabs"></div>
+  <div class="panel"><ul id="panel"></ul></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <h2 data-i="n_gal"></h2>
+  <div class="gal">
+    <button data-img="photo1.jpg"><img src="photo1.jpg" alt=""></button>
+    <button data-img="photo2.jpg"><img src="photo2.jpg" alt=""></button>
+    <button data-img="photo3.jpg"><img src="photo3.jpg" alt=""></button>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 data-i="n_contact"></h2>
+  <div class="contact">
+    <div class="card">
+      <small data-i="phone"></small>
+      <div class="big"><a href="tel:877474579942" style="text-decoration:none">877474579942</a></div>
+      <div class="btns">
+        <a class="btn main" href="tel:877474579942" data-i="call"></a>
+        <button class="btn line" id="copy" data-i="copy"></button>
+        <span class="toast" id="toast" role="status"></span>
+      </div>
+    </div>
+    <div class="card">
+      <small data-i="notion_t"></small>
+      <div class="big">Notion</div>
+      <a class="btn main" target="_blank" rel="noopener" href="https://app.notion.com/p/43ca282a689c80d49f9bc3d2cb2cd4e9?v=35c8e372f24d4a63ac169120db614212&source=copy_link" data-i="notion_b"></a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>© 2026 Каршалова Аяжан Бақытжанқызы · 216-топ</footer>
+<button class="top" id="top" aria-label="Up">↑</button>
+<div class="lb" id="lb"><button aria-label="Close">×</button><img alt=""></div>
+
+<script src="script.js"></script>
+</body>
+</html>
